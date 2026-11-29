@@ -23,20 +23,20 @@
     "crossref:2041-1723": 560,
     "crossref:2731-9121": 0,
     "crossref:2045-2322": 560,
-    "crossref-topic:social": 1050,
+    "crossref-topic:social": 1120,
     "crossref:2375-2548": 630,
     "crossref:2470-9476": 70,
     "crossref:0896-6273": 630,
-    "crossref-topic:world": 1190,
+    "crossref-topic:world": 1260,
     "arxiv:world": 300,
     "arxiv:emotion": 1200,
     "arxiv:mind": 240,
-    "arxiv:person": 0,
-    "arxiv:cognition": 420,
-    "arxiv:social": 60,
-    "crossref:1548-7105": 210,
-    "crossref:1087-0156": 210,
-    "crossref:2662-8457": 70,
+    "arxiv:person": 60,
+    "arxiv:cognition": 480,
+    "arxiv:social": 120,
+    "crossref:1548-7105": 280,
+    "crossref:1087-0156": 280,
+    "crossref:2662-8457": 0,
     "crossref:2520-1131": 0,
     "crossref:1745-2473": 0,
     "crossref:1078-8956": 140,
@@ -281,7 +281,7 @@
       "error": false
     },
     "paper-593efc909d6033dc": {
-      "reviewed_at": "2026-10-30",
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     },
@@ -1691,7 +1691,7 @@
       "error": false
     },
     "paper-e62b3d3bd86d1273": {
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     },
@@ -1941,7 +1941,7 @@
       "error": true
     },
     "paper-b0c264762809e1cc": {
-      "reviewed_at": "2026-11-21",
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     },
@@ -1971,7 +1971,7 @@
       "error": false
     },
     "paper-c4945c0b980f0d31": {
-      "reviewed_at": "2026-11-07",
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     },
@@ -1981,7 +1981,7 @@
       "error": true
     },
     "paper-430659232806bab4": {
-      "reviewed_at": "2026-11-21",
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     },
@@ -2122,6 +2122,31 @@
     },
     "paper-13c7d2df009007d9": {
       "reviewed_at": "2026-11-27",
+      "accepted": true,
+      "error": true
+    },
+    "paper-a88abdb272342c52": {
+      "reviewed_at": "2026-11-29",
+      "accepted": true,
+      "error": false
+    },
+    "paper-8850fbca63df2cac": {
+      "reviewed_at": "2026-11-29",
+      "accepted": true,
+      "error": false
+    },
+    "paper-83495e31be64646f": {
+      "reviewed_at": "2026-11-29",
+      "accepted": true,
+      "error": true
+    },
+    "paper-f0765d1b986ae060": {
+      "reviewed_at": "2026-11-29",
+      "accepted": true,
+      "error": false
+    },
+    "paper-46d071f37c486620": {
+      "reviewed_at": "2026-11-29",
       "accepted": true,
       "error": true
     }
