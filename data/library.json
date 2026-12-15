@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "papers": [
     {
       "title": "A foundation model to predict and capture human cognition",
@@ -996,7 +996,6 @@
       "pdf": "https://arxiv.org/pdf/1306.5279",
       "doi": "10.1016/j.artint.2015.09.004",
       "doi_aliases": [
-        "10.1016/j.artint.2015.09.004",
         "10.48550/arXiv.1306.5279"
       ],
       "published": "2016-01",
@@ -11042,6 +11041,32 @@
       "summary_method": "AI 根据公开摘要整理并复核；研究边界包含证据范围判断",
       "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "id": "paper-8836f5a5595cabc3"
+    },
+    {
+      "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging",
+      "doi": "10.1038/s41592-026-03343-z",
+      "url": "https://doi.org/10.1038/s41592-026-03343-z",
+      "venue": "Nature Methods",
+      "published": "2026-12-15",
+      "status": "published",
+      "authors": "Ihuan Gunawan et al.",
+      "metadata_source": "Crossref",
+      "summary_source": "https://api.crossref.org/works/10.1038%2Fs41592-026-03343-z",
+      "group": "family",
+      "topic": "cognition",
+      "title_zh": "生成语义多重性（SemaPlex）：增强荧光多重成像的可访问性和可扩展性",
+      "summary": "研究通过生成语义多重性（SemaPlex）策略，将多重荧光成像的标记数量从标准的四到五重扩展到几倍，以增强复杂多分子细胞过程的空间解析度。该研究通过合成混合标记物并使用深度学习技术实现精确的计算多重性，提高了细胞表型分类的准确性。此外，该方法成功地在四个通道中获取十个标记，以模拟真实的多重标记，并准确重建了单细胞表型的定量 manifold，揭示了细胞周期和有丝分裂的动力学。",
+      "target": "提高多重荧光成像的标记数量和可扩展性",
+      "method": "通过合成混合标记物并使用深度学习技术实现计算多重性，增强细胞表型分类的准确性",
+      "evidence": "通过合成混合标记物并使用深度学习技术实现计算多重性，成功在四个通道中获取十个标记，并准确重建了单细胞表型的定量 manifold",
+      "limitation": "当前证据未明确指出该方法是否适用于所有类型的细胞成像",
+      "kind": "计算方法",
+      "selection_reason": "该研究提出了一种名为SemaPlex的方法，通过深度学习策略实现荧光成像的多标记复用，从而提高标记复用的可访问性和可扩展性。该方法通过实验验证了其在标记复用中的性能，并展示了其在细胞表型分类和细胞周期及有丝分裂动力学重建中的应用。这表明该研究在深度学习与荧光成像技术的结合上有实质性的贡献。",
+      "added": "2026-12-16",
+      "added_at": "2026-12-16T04:11:29+08:00",
+      "summary_method": "AI 根据公开摘要整理并复核；研究边界包含证据范围判断",
+      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "id": "paper-094115a7aa406f30"
     }
   ],
   "summary_refresh": {
