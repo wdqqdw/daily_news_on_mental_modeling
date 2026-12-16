@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T04:51:03+08:00",
+  "checked_at": "2026-12-16T20:57:38+08:00",
   "mode": "daily-collection",
-  "added_count": 1,
-  "total_count": 386,
-  "reviewed_count": 14,
-  "review_errors": 13,
+  "added_count": 3,
+  "total_count": 389,
+  "reviewed_count": 12,
+  "review_errors": 7,
   "successful_sources": [
     "ACL: 2021.acl",
     "ACL: 2021.emnlp",
@@ -72,26 +72,29 @@
     "arXiv history mind",
     "arXiv history world",
     "arXiv recent cognition",
-    "arXiv recent emotion",
+    "arXiv recent emotion via DataCite",
     "arXiv recent mind",
     "arXiv recent person",
     "arXiv recent social",
-    "arXiv recent world"
+    "arXiv recent world via DataCite"
   ],
   "unavailable_sources": [],
-  "fallback_sources": [],
+  "fallback_sources": [
+    "arXiv recent emotion: DataCite arXiv DOI metadata; The read operation timed out",
+    "arXiv recent world: DataCite arXiv DOI metadata; HTTP Error 429: Unknown Error"
+  ],
   "not_published_sources": [
     "ACL: 2026.naacl"
   ],
-  "candidate_count": 1482,
-  "recent_candidates": 857,
-  "historical_candidates": 625,
+  "candidate_count": 1484,
+  "recent_candidates": 853,
+  "historical_candidates": 631,
   "search_mode": "recent-and-historical",
   "general_ai_search": "nsc-recent-180d",
-  "general_ai_candidates": 175,
-  "unseen_candidates": 1335,
-  "historical_added": 0,
-  "recent_added": 1,
-  "arxiv_added": 0,
+  "general_ai_candidates": 179,
+  "unseen_candidates": 1325,
+  "historical_added": 1,
+  "recent_added": 2,
+  "arxiv_added": 3,
   "general_ai_added": 0
 }

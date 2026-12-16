@@ -19,18 +19,18 @@
     "crossref:2397-3374": 770,
     "crossref:2522-5839": 140,
     "crossref:1097-6256": 770,
-    "crossref-topic:cognition": 1330,
+    "crossref-topic:cognition": 1400,
     "crossref:2041-1723": 560,
     "crossref:2731-9121": 0,
     "crossref:2045-2322": 560,
-    "crossref-topic:social": 1190,
+    "crossref-topic:social": 1260,
     "crossref:2375-2548": 700,
     "crossref:2470-9476": 0,
     "crossref:0896-6273": 700,
     "crossref-topic:world": 1330,
-    "arxiv:world": 420,
-    "arxiv:emotion": 1320,
-    "arxiv:mind": 360,
+    "arxiv:world": 0,
+    "arxiv:emotion": 1380,
+    "arxiv:mind": 420,
     "arxiv:person": 180,
     "arxiv:cognition": 600,
     "arxiv:social": 240,
@@ -38,8 +38,8 @@
     "crossref:1087-0156": 280,
     "crossref:2662-8457": 0,
     "crossref:2520-1131": 0,
-    "crossref:1745-2473": 70,
-    "crossref:1078-8956": 210,
+    "crossref:1745-2473": 0,
+    "crossref:1078-8956": 280,
     "crossref:2405-4712": 140,
     "crossref:2666-979X": 140,
     "crossref:1535-6108": 140
@@ -1691,7 +1691,7 @@
       "error": false
     },
     "paper-e62b3d3bd86d1273": {
-      "reviewed_at": "2026-11-29",
+      "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
     },
@@ -1716,7 +1716,7 @@
       "error": true
     },
     "paper-9953d5ba53c49673": {
-      "reviewed_at": "2026-11-09",
+      "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
     },
@@ -1941,7 +1941,7 @@
       "error": true
     },
     "paper-b0c264762809e1cc": {
-      "reviewed_at": "2026-11-29",
+      "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
     },
@@ -1971,7 +1971,7 @@
       "error": false
     },
     "paper-c4945c0b980f0d31": {
-      "reviewed_at": "2026-11-29",
+      "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
     },
@@ -1981,7 +1981,7 @@
       "error": true
     },
     "paper-430659232806bab4": {
-      "reviewed_at": "2026-11-29",
+      "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
     },
@@ -2231,6 +2231,41 @@
       "error": true
     },
     "paper-031de93ac4dcb597": {
+      "reviewed_at": "2026-12-16",
+      "accepted": true,
+      "error": true
+    },
+    "paper-f53513a20099f2e0": {
+      "reviewed_at": "2026-12-16",
+      "accepted": true,
+      "error": true
+    },
+    "paper-46fb5e12975d2805": {
+      "reviewed_at": "2026-12-16",
+      "accepted": true,
+      "error": false
+    },
+    "paper-75c6b7513066cf43": {
+      "reviewed_at": "2026-12-16",
+      "accepted": false,
+      "error": false
+    },
+    "paper-e4c3f9530b28a03d": {
+      "reviewed_at": "2026-12-16",
+      "accepted": true,
+      "error": false
+    },
+    "paper-de0da56cd865b937": {
+      "reviewed_at": "2026-12-16",
+      "accepted": true,
+      "error": false
+    },
+    "paper-03954e129228c94b": {
+      "reviewed_at": "2026-12-16",
+      "accepted": false,
+      "error": false
+    },
+    "paper-1994fc7c154826b4": {
       "reviewed_at": "2026-12-16",
       "accepted": true,
       "error": true
