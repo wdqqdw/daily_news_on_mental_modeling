@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "papers": [
     {
       "title": "A foundation model to predict and capture human cognition",
@@ -11259,6 +11259,32 @@
       "summary_method": "AI 根据公开摘要整理并复核；研究边界包含证据范围判断",
       "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "id": "paper-29ed497488670b4f"
+    },
+    {
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "doi": "10.1038/s41467-026-81144-w",
+      "url": "https://doi.org/10.1038/s41467-026-81144-w",
+      "venue": "Nature Communications",
+      "published": "2026-12-18",
+      "status": "published",
+      "authors": "Yumin Lian et al.",
+      "metadata_source": "Crossref",
+      "summary_source": "https://www.nature.com/articles/s41467-026-81144-w",
+      "group": "family",
+      "topic": "cognition",
+      "title_zh": "认知评价引导的空间组学技术在组织尺度上发现细胞类型特异性结构",
+      "summary": "该研究开发了一种结合多重蛋白质和RNA成像与可解释机器学习的空间组学框架，用于在小鼠大脑中以亚细胞分辨率（约260 nm）分析多达46种蛋白质和79种RNA物种的细胞类型特异性分子和结构架构。通过可解释深度学习识别可解释的细胞类型特异性亚核结构特征，并通过定量分析独立验证。该框架实现了组织尺度的细胞类型分类和结构特征发现，为机制研究、高内涵筛选和转化应用提供了广泛适用的平台。",
+      "target": "开发一种空间组学技术，用于细胞类型特异性结构的发现",
+      "method": "结合多重蛋白质和RNA成像与可解释机器学习进行大规模图像分析",
+      "evidence": "通过分析小鼠大脑中的46种蛋白质和79种RNA物种，识别并验证了细胞类型特异性亚核结构特征",
+      "limitation": "当前证据仅限于小鼠大脑，不能推广到其他组织或物种",
+      "kind": "计算方法",
+      "selection_reason": "该研究开发了一种集成的空间组学框架，结合了多路蛋白和RNA成像，并使用可解释的深度学习来映射细胞类型特异性分子和结构架构。通过实验，该研究展示了核蛋白和染色质特征可以准确地进行大脑细胞类型分类和空间组织映射。解释性深度学习识别出可解释的细胞类型特异性亚核结构特征，这些特征通过定量分析独立验证。这些方法为组织尺度的细胞类型分类和结构特征发现提供了广泛适用的平台，支持认知和决策研究。",
+      "added": "2026-12-19",
+      "added_at": "2026-12-19T14:05:40+08:00",
+      "summary_method": "AI 根据公开摘要整理并复核；研究边界包含证据范围判断",
+      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "id": "paper-a03cf58ffc7ad5a6"
     }
   ],
   "summary_refresh": {
